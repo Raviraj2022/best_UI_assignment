@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brandstory Assignment</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <link href="./style.css" rel="stylesheet" />
+  <!-- Add this in your HTML head -->
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+<script src="./app.js"></script>
+<style>
+  .swiper-wrapper{
+    width: 80% !important;
+  }
+</style>
+</head>
+<body class="text-gray-800">
+  <!-- Header -->
+<header class="sticky top-0 z-50 bg-white shadow">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center py-4">
+      <!-- Logo -->
+      <a href="#" class="text-xl font-bold bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 text-transparent bg-clip-text">
+        BrandStory
+      </a>
+      
+      <!-- Desktop Nav -->
+      <nav class="hidden 2xl:flex space-x-6">
+        <a href="#choose" class="text-gray-700 hover:text-blue-600">Choose</a>
+        <a href="#company" class="text-gray-700 hover:text-blue-600">Company</a>
+        <a href="#imp" class="text-gray-700 hover:text-blue-600">Importance</a>
+        <a href="#services" class="text-gray-700 hover:text-blue-600">Services</a>
+        <a href="#partners" class="text-gray-700 hover:text-blue-600">Partners</a>
+        <a href="#strategy" class="text-gray-700 hover:text-blue-600">Strategy</a>
+        <a href="#process" class="text-gray-700 hover:text-blue-600">Process</a>
+        <a href="#client" class="text-gray-700 hover:text-blue-600">Client</a>
+        <a href="#media" class="text-gray-700 hover:text-blue-600">Media</a>
+        <a href="#business" class="text-gray-700 hover:text-blue-600">Business</a>
+        <a href="#location" class="text-gray-700 hover:text-blue-600">Location</a>
+        <a href="#grow" class="text-gray-700 hover:text-blue-600">Grow</a>
+        <a href="#faq" class="text-gray-700 hover:text-blue-600">FAQs</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="menu-toggle" class="2xl:hidden focus:outline-none text-gray-800">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+             viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="2xl:hidden hidden flex-col space-y-4 pb-4 overflow-auto text-center font-semibold text-xl max-h-[80vh]">
+      <a href="#choose" class="block text-gray-700 hover:text-blue-600">Choose</a>
+        <a href="#company" class="block text-gray-700 hover:text-blue-600">Company</a>
+        <a href="#imp" class="block text-gray-700 hover:text-blue-600">Importance</a>
+        <a href="#services" class="block text-gray-700 hover:text-blue-600">Services</a>
+        <a href="#partners" class="block text-gray-700 hover:text-blue-600">Partners</a>
+        <a href="#strategy" class="block text-gray-700 hover:text-blue-600">Strategy</a>
+        <a href="#process" class="block text-gray-700 hover:text-blue-600">Process</a>
+        <a href="#client" class="block text-gray-700 hover:text-blue-600">Client</a>
+        <a href="#media" class="block text-gray-700 hover:text-blue-600">Media</a>
+        <a href="#business" class="block text-gray-700 hover:text-blue-600">Business</a>
+        <a href="#location" class="block text-gray-700 hover:text-blue-600">Location</a>
+        <a href="#grow" class="block text-gray-700 hover:text-blue-600">Grow</a>
+        <a href="#faq" class="block text-gray-700 hover:text-blue-600">FAQs</a>
+    </div>
+
+    <!-- <div id="mobile-menu"
+         class="hidden flex-col lg:flex-row lg:flex lg:flex-wrap space-y-4 lg:space-y-0 lg:space-x-6 pb-4 lg:pb-0 transition-all duration-300 ease-in-out">
+      <a href="#choose" class="nav-link text-gray-700 hover:text-blue-600">Choose</a>
+      <a href="#company" class="nav-link text-gray-700 hover:text-blue-600">Company</a>
+      <a href="#imp" class="nav-link text-gray-700 hover:text-blue-600">Importance</a>
+      <a href="#services" class="nav-link text-gray-700 hover:text-blue-600">Services</a>
+      <a href="#partners" class="nav-link text-gray-700 hover:text-blue-600">Partners</a>
+      <a href="#strategy" class="nav-link text-gray-700 hover:text-blue-600">Strategy</a>
+      <a href="#process" class="nav-link text-gray-700 hover:text-blue-600">Process</a>
+      <a href="#client" class="nav-link text-gray-700 hover:text-blue-600">Client</a>
+      <a href="#media" class="nav-link text-gray-700 hover:text-blue-600">Media</a>
+      <a href="#business" class="nav-link text-gray-700 hover:text-blue-600">Business</a>
+      <a href="#location" class="nav-link text-gray-700 hover:text-blue-600">Location</a>
+      <a href="#grow" class="nav-link text-gray-700 hover:text-blue-600">Grow</a>
+      <a href="#faq" class="nav-link text-gray-700 hover:text-blue-600">FAQs</a>
+    </div> -->
+  </div>
+</header>
+
+  
+  <!-- SECTION TEMPLATE -->
+  <!-- SECTION 1: SEO Company Banner -->
+<section id="choose" class="hero-section bg-gray-400 pb-4 lg:py-12 lg:px-12 flex flex-col-reverse lg:flex-row items-center gap-10">
+    <!-- Left Content -->
+    <div class="content max-w-xl px-6">
+      <h1 class="text-xl md:text-4xl font-bold leading-tight mb-4 text-gray-800">
+        Top-Rated SEO Company in Dubai | Drive Organic Growth
+      </h1>
+      <p class="text-lg font-medium text-gray-600 mb-2">
+        Boost Your Online Presence with Data-Driven SEO Strategies
+      </p>
+      <p class="text-base text-gray-600 mb-4">
+        We help businesses in Dubai dominate search rankings with cutting-edge, ROI-focused SEO solutions. 
+        Increase visibility, attract qualified leads, and grow your revenue with our expert team.
+      </p>
+      <ul class="text-base text-gray-700 space-y-1 mb-6">
+        <li>✅ Data-based reports | Proven results | Tailored strategies</li>
+        <li>✅ 95%+ client retention rate | 🚀 650k+ keywords ranked</li>
+      </ul>
+      <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition duration-300">
+        Get a Free SEO Audit
+      </button>
+    </div>
+  
+    <!-- Right Image -->
+    <div class="image-container w-full lg:w-1/2">
+      <img
+        src="./images/Famous-Buildings-in-Dubai.jpg"
+        alt="Dubai Skyline"
+        class="w-full h-auto md:rounded-xl shadow-lg"
+      />
+    </div>
+  </section>
+  
+
+  <!-- SECTION 2 -->
+<section id="company" class="py-12 px-6 bg-gray-100">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-xl md:text-4xl text-center md:text-4xl font-bold text-gray-800 mb-6">
+        Why Choose Our SEO Company in Dubai?
+      </h2>
+      <p class="text-md text-center text-gray-700 mb-4">
+        At our SEO agency in Dubai, we specialize in delivering measurable results through 
+        innovative strategies tailored to each business. Our team of experts leverages data, 
+        creativity, and experience to help clients climb search engine rankings organically.
+      </p>
+      <p class="text-md text-center text-gray-700">
+        Whether you're a small startup or a large enterprise, we offer personalized support, 
+        transparent reporting, and continuous optimization to ensure your brand remains visible 
+        and competitive in the digital landscape.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 3 -->
+<section id="imp" class="py-12 px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-xl md:text-4xl font-bold text-gray-800 mb-10">
+        Importance Of SEO In Dubai
+      </h2>
+  
+      <!-- Centered grid -->
+      <div class="flex flex-wrap justify-center gap-6">
+        <!-- Div 1 -->
+        <div class="w-72 bg-gray-100 p-6 rounded-xl shadow flex flex-col items-start space-y-3">
+          <!-- Logo -->
+          <img src="https://cdn-icons-png.flaticon.com/512/3106/3106773.png" alt="Keyword Icon" class="w-10 h-10">
+        
+          <!-- Heading -->
+          <h3 class="text-xl font-semibold text-gray-800">Keyword Research</h3>
+        
+          <!-- Description -->
+          <p class="text-gray-600 text-sm">
+            Discover the most effective keywords for your niche and target audience.
+          </p>
+        </div>
+        
+  
+        <!-- Div 2 -->
+        <!-- <div class="w-72 bg-gray-100 p-6 rounded-xl shadow"> -->
+          <div class="w-72 bg-gray-100 p-6 rounded-xl shadow flex flex-col items-start space-y-3">
+            <!-- Logo -->
+            <img src="https://cdn-icons-png.flaticon.com/512/3106/3106773.png" alt="Keyword Icon" class="w-10 h-10">
+          
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">On-Page Optimization</h3>
+           <!-- Description -->
+           <p class="text-gray-600 text-sm">
+            Discover the most effective keywords for your niche and target audience.
+          </p>
+
+        </div>
+  
+        <!-- Div 3 -->
+        <div class="w-72 bg-gray-100 p-6 rounded-xl shadow flex flex-col items-start space-y-3">
+          <!-- Logo -->
+          <img src="https://cdn-icons-png.flaticon.com/512/3106/3106773.png" alt="Keyword Icon" class="w-10 h-10">
+        
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical SEO</h3>
+          <p class="text-gray-600 text-sm">
+            Discover the most effective keywords for your niche and target audience.
+          </p>
+
+        </div>
+  
+        <!-- Div 4 -->
+        <div class="w-72 bg-gray-100 p-6 rounded-xl shadow flex flex-col items-start space-y-3">
+          <!-- Logo -->
+          <img src="https://cdn-icons-png.flaticon.com/512/3106/3106773.png" alt="Keyword Icon" class="w-10 h-10">
+        
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Content Strategy</h3>
+          <p class="text-gray-600 text-sm">
+            Discover the most effective keywords for your niche and target audience.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+   <!-- SECTION 4 -->
+<section  id="services" class="py-12 px-6 bg-white">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-xl md:text-4xl font-bold text-gray-800 mb-10">
+        Our Core SEO Services
+      </h2>
+  
+      <!-- Centered grid -->
+      <div class="flex flex-wrap justify-center gap-6">
+        <!-- Div 1 -->
+        <div class="w-72 bg-gray-100 p-6 rounded-xl shadow flex flex-col items-start space-y-3">
+          <!-- Logo -->
+          <img src="https://cdn-icons-png.flaticon.com/512/3106/3106773.png" alt="Keyword Icon" class="w-10 h-10">
+        
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical SEO</h3>
+          <p class="text-gray-600 text-sm">
+            Discover the most effective keywords for your niche and target audience.
+          </p>
+
+        </div>
+  
+  
+        <!-- Div 2 -->
+        <div class="w-72 bg-gray-100 p-6 rounded-xl shadow flex flex-col items-start space-y-3">
+          <!-- Logo -->
+          <img src="https://cdn-icons-png.flaticon.com/512/3106/3106773.png" alt="Keyword Icon" class="w-10 h-10">
+        
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical SEO</h3>
+          <p class="text-gray-600 text-sm">
+            Discover the most effective keywords for your niche and target audience.
+          </p>
+
+        </div>
+  
+  
+        <!-- Div 3 -->
+        <div class="w-72 bg-gray-100 p-6 rounded-xl shadow flex flex-col items-start space-y-3">
+          <!-- Logo -->
+          <img src="https://cdn-icons-png.flaticon.com/512/3106/3106773.png" alt="Keyword Icon" class="w-10 h-10">
+        
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical SEO</h3>
+          <p class="text-gray-600 text-sm">
+            Discover the most effective keywords for your niche and target audience.
+          </p>
+
+        </div>
+  
+  
+        <!-- Div 4 -->
+        <div class="w-72 bg-gray-100 p-6 rounded-xl shadow flex flex-col items-start space-y-3">
+          <!-- Logo -->
+          <img src="https://cdn-icons-png.flaticon.com/512/3106/3106773.png" alt="Keyword Icon" class="w-10 h-10">
+        
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical SEO</h3>
+          <p class="text-gray-600 text-sm">
+            Discover the most effective keywords for your niche and target audience.
+          </p>
+
+        </div>
+  
+        <!-- Div 4 -->
+        <div class="w-72 bg-gray-100 p-6 rounded-xl shadow flex flex-col items-start space-y-3">
+          <!-- Logo -->
+          <img src="https://cdn-icons-png.flaticon.com/512/3106/3106773.png" alt="Keyword Icon" class="w-10 h-10">
+        
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical SEO</h3>
+          <p class="text-gray-600 text-sm">
+            Discover the most effective keywords for your niche and target audience.
+          </p>
+
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- SECTION 5 -->
+<section id="strategy" class="py-12 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto">
+      <!-- Section Heading -->
+      <h2 class="text-xl md:text-4xl font-bold text-gray-800 mb-4 text-center">
+        Key Elements of Our SEO Strategy
+      </h2>
+      <p class="text-lg text-gray-600 mb-10 text-center">
+        We implement a comprehensive approach that includes all essential SEO components to help your business thrive online.
+      </p>
+  
+      <!-- Grid layout for 8 items, 2 per row -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:mx-56">
+        <!-- Feature Box 1 -->
+        <div class="bg-slate-300 p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical Audit</h3>
+          <p class="text-gray-900 text-[14px] mb-2">We conduct a detailed analysis of technical SEO factors affecting your site.</p>
+          <ul class="space-y-1 text-[13px] font-bold text-gray-900">
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Site speed analysis</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Mobile responsiveness</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Broken link detection</span>
+            </li>
+          </ul>
+        </div>
+        
+  
+        <!-- Feature Box 2 -->
+        <div class="bg-orange-50 p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical Audit</h3>
+          <p class="text-gray-900 text-[14px] mb-2">We conduct a detailed analysis of technical SEO factors affecting your site.</p>
+          <ul class="space-y-1 text-[13px] font-bold text-gray-900">
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Site speed analysis</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Mobile responsiveness</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Broken link detection</span>
+            </li>
+          </ul>
+        </div>
+  
+        <!-- Feature Box 3 -->
+        <div class="bg-red-50 p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical Audit</h3>
+          <p class="text-gray-900 text-[14px] mb-2">We conduct a detailed analysis of technical SEO factors affecting your site.</p>
+          <ul class="space-y-1 text-[13px] font-bold text-gray-900">
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Site speed analysis</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Mobile responsiveness</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Broken link detection</span>
+            </li>
+          </ul>
+        </div>
+  
+        <!-- Feature Box 4 -->
+        <div class="bg-zinc-200 p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical Audit</h3>
+          <p class="text-gray-900 text-[14px] mb-2">We conduct a detailed analysis of technical SEO factors affecting your site.</p>
+          <ul class="space-y-1 text-[13px] font-bold text-gray-900">
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Site speed analysis</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Mobile responsiveness</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Broken link detection</span>
+            </li>
+          </ul>
+        </div>
+  
+        <!-- Feature Box 5 -->
+        <div class="bg-purple-50 p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical Audit</h3>
+          <p class="text-gray-900 text-[14px] mb-2">We conduct a detailed analysis of technical SEO factors affecting your site.</p>
+          <ul class="space-y-1 text-[13px] font-bold text-gray-900">
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Site speed analysis</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Mobile responsiveness</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Broken link detection</span>
+            </li>
+          </ul>
+        </div>
+  
+        <!-- Feature Box 6 -->
+        <div class="bg-lime-50 p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical Audit</h3>
+          <p class="text-gray-900 text-[14px] mb-2">We conduct a detailed analysis of technical SEO factors affecting your site.</p>
+          <ul class="space-y-1 text-[13px] font-bold text-gray-900">
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Site speed analysis</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Mobile responsiveness</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Broken link detection</span>
+            </li>
+          </ul>
+        </div>
+        <!-- Feature Box 7 -->
+        <div class="bg-yellow-50 p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Technical Audit</h3>
+          <p class="text-gray-900 text-[14px] mb-2">We conduct a detailed analysis of technical SEO factors affecting your site.</p>
+          <ul class="space-y-1 text-[13px] font-bold text-gray-900">
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Site speed analysis</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Mobile responsiveness</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-3 h-3 text-white font-bold border border-black bg-black rounded-lg mt-1" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Broken link detection</span>
+            </li>
+          </ul>
+        </div>
+  
+        <!-- Feature Box 8 -->
+        <div class="bg-neutral-900 p-6 rounded-xl shadow">
+         
+           
+          <div class="text-center items-center mt-4">
+            <p class="mb-3 text-white font-semibold">Want to see similar results for your business?</p>
+            <button class="bg-gray-100 hover:bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold transition duration-300">
+              Get a Free SEO Audit
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- SECTION 6 -->
+<section id="partners" class="py-12 px-6 bg-white">
+    <div class="max-w-6xl mx-auto text-center">
+      
+  
+      <!-- Hexagon Grid -->
+      <h2 class="section-heading text-xl md:text-4xl">Why Choose Us as Your SEO Partner in Dubai?</h2>
+  <p class="section-desc">Here’s why top brands trust us:</p>
+
+  <div class="hexagon-container">
+    
+    <div class="hexagon-wrapper left">
+      <div class="hexagon"></div>
+      <div class="hexagon-content">
+        <div class="icon">📍</div>
+        <h3 class="font-bold">Local Expertise in Dubai's Market</h3>
+        <!-- <p>Deep knowledge of Dubai's market and search trends.</p> -->
+      </div>
+    </div>
+    <div class="hexagon-wrapper right">
+      <div class="hexagon"> Helol</div>
+      <div class="hexagon-content">
+        <div class="icon">📍</div>
+        <h3 class="font-bold">Proven Results with Data-Driven SEO</h3>
+        <!-- <p>Deep knowledge of Dubai's market and search trends.</p> -->
+      </div>
+    </div>
+    <div class="hexagon-wrapper left">
+      <div class="hexagon"></div>
+      <div class="hexagon-content">
+        <div class="icon">📍</div>
+        <h3 class="font-bold">Transparent & Insightful Reporting</h3>
+        <!-- <p>Deep knowledge of Dubai's market and search trends.</p> -->
+      </div>
+    </div>
+    <div class="hexagon-wrapper right">
+      <div class="hexagon"></div>
+      <div class="hexagon-content">
+        <div class="icon">📍</div>
+        <h3 class="font-bold">Customized</h3>
+        <!-- <p>Deep knowledge of Dubai's market and search trends.</p> -->
+      </div>
+    </div>
+    <div class="hexagon-wrapper left">
+      <div class="hexagon"></div>
+      <div class="hexagon-content">
+        <div class="icon">📍</div>
+        <h3 class="font-bold">Dedicated Team of SEO Experts</h3>
+        <!-- <p>Deep knowledge of Dubai's market and search trends.</p> -->
+      </div>
+    </div>
+    <div class="hexagon-wrapper">
+      <div class="hexagon"></div>
+      <!-- <div class="hexagon-content">
+        <div class="icon">📍</div>
+        <h3 class="font-bold">Local Expertise</h3>
+        <p>Deep knowledge of Dubai's market and search trends.</p>
+      </div> -->
+    </div>
+</div>
+</div>
+  </section>
+<!-- Section 7 -->
+<section id="process" class="py-16 bg-gray-50" id="seventh-section">
+  <div class="container mx-auto px-4">
+    <!-- Section heading -->
+    <h2 class="text-xl md:text-4xl font-bold text-center mb-12">Our Comprehensive SEO Process</h2>
+
+    <div class="flex flex-col md:flex-row items-start gap-12 lg:mx-40">
+      <!-- Left side: Tabs -->
+      <div class="w-full md:w-1/2">
+        <ul class="space-y-2 text-gray-700">
+          <li>
+            <button onclick="showTab('tab1')" class="tab-but w-full text-left px-4 py-2 rounded hover:bg-purple-100 transition font-medium" id="btn-tab1">
+              Expert SEO Analysis
+            </button>
+          </li>
+          <li>
+            <button onclick="showTab('tab2')" class="tab-but w-full text-left px-4 py-2 rounded hover:bg-purple-100 transition font-medium" id="btn-tab2">
+              Customized Strategies
+            </button>
+          </li>
+          <li>
+            <button onclick="showTab('tab3')" class="tab-but w-full text-left px-4 py-2 rounded hover:bg-purple-100 transition font-medium" id="btn-tab3">
+              Real-Time Reporting
+            </button>
+          </li>
+          <li>
+            <button onclick="showTab('tab4')" class="tab-but w-full text-left px-4 py-2 rounded hover:bg-purple-100 transition font-medium" id="btn-tab4">
+              Proven Track Record
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right side: Content for each tab -->
+      <div class="w-full md:w-1/2">
+        <!-- Tab 1 -->
+        <div id="tab1" class="tab-imp bg-red-100 p-6 rounded-lg">
+          <img src="./images/Dubai-Iconic-Buildings.webp" alt="SEO Analysis" class="rounded-lg shadow-lg mb-4 mx-auto md:mx-0">
+          <p class="text-gray-600">
+            Our experts conduct deep SEO audits to identify ranking gaps and opportunities for growth in your niche.
+          </p>
+        </div>
+
+        <!-- Tab 2 -->
+        <div id="tab2" class="tab-imp bg-blue-100 p-6 rounded-lg hidden">
+          <img src="./images/Dubai-Iconic-Buildings.webp" alt="Customized Strategies" class="rounded-lg shadow-lg mb-4 mx-auto md:mx-0">
+          <p class="text-gray-600">
+            Every business is unique—our team crafts tailored SEO strategies to align with your brand goals.
+          </p>
+        </div>
+
+        <!-- Tab 3 -->
+        <div id="tab3" class="tab-imp bg-green-100 p-6 rounded-lg hidden">
+          <img src="./images/Dubai-Iconic-Buildings.webp" alt="Real-Time Reporting" class="rounded-lg shadow-lg mb-4 mx-auto md:mx-0">
+          <p class="text-gray-600">
+            Get 24/7 access to dashboards tracking your website traffic, keyword rankings, and campaign performance.
+          </p>
+        </div>
+
+        <!-- Tab 4 -->
+        <div id="tab4" class="tab-imp bg-yellow-100 p-6 rounded-lg hidden">
+          <img src="./images/Dubai-Iconic-Buildings.webp" alt="Proven Track Record" class="rounded-lg shadow-lg mb-4 mx-auto md:mx-0">
+          <p class="text-gray-600">
+            We’ve helped 200+ businesses reach the first page of Google—see the real impact we can make.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  
+  <!-- Section8 -->
+ 
+  
+  <section id="client" class="py-16 bg-gray-100" id="eighth-section">
+    <div class="container mx-auto px-4">
+      <!-- Heading -->
+      <h2 class="text-xl md:text-4xl font-bold text-center mb-4">What Our Clients Say</h2>
+      <p class="text-center mb-10 text-gray-600">
+        Real businesses. Real results. See how our Dubai SEO strategies have helped brands grow.
+      </p>
+  
+      <!-- Swiper Carousel Container -->
+      <div class="relative md:mx-20">
+        <!-- Arrows -->
+        <div class="swiper-button-prev !left-[-40px] !text-black hidden md:block"></div>
+        <div class="swiper-button-next !right-[-40px] !text-black hidden md:block"></div>
+  
+        <!-- Swiper -->
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+  
+            <!-- Slide -->
+            <div class="swiper-slide">
+              <div class="bg-white rounded-xl shadow p-2 md:p-8 flex flex-col lg:flex-row gap-8 items-center">
+                <!-- Left Side Image -->
+                <div class="flex-shrink-0 w-full lg:w-1/2">
+                  <img src="./images/images.jpeg" alt="Client" class="rounded-lg w-full object-cover">
+                </div>
+  
+                <!-- Right Side Text Content -->
+                <div class="w-full lg:w-1/2">
+                  <h3 class="text-xl font-semibold mb-2">E-Commerce SEO in Downtown Dubai</h3>
+                  <p class="mb-2 text-gray-600"><strong>Client:</strong> Leading Fashion Retailer in Dubai</p>
+                  <p class="font-semibold mb-2">Results:</p>
+                  <ul class="list-disc list-inside text-gray-600 mb-4">
+                    <li>150% increase in organic traffic within 6 months</li>
+                    <li>85% boost in online sales through targeted SEO campaigns</li>
+                    <li>#1 ranking for high-competition keywords like “luxury fashion in Dubai”</li>
+                  </ul>
+                  <blockquote class="italic text-gray-700 border-t pt-4">
+                    “Brandstory transformed our online visibility. Our sales skyrocketed thanks to their expert SEO strategies!”
+                  </blockquote>
+                  <p class="mt-2 font-semibold text-gray-800">Mighty Warner</p>
+                </div>
+              </div>
+              </div>
+              <div class="swiper-slide">
+              <div class="bg-white rounded-xl shadow p-2 md:p-8 flex flex-col lg:flex-row gap-8 items-center">
+                <!-- Left Side Image -->
+                <div class="flex-shrink-0 w-full lg:w-1/2">
+                  <img src="./images/images.jpeg" alt="Client" class="rounded-lg w-full object-cover">
+                </div>
+  
+                <!-- Right Side Text Content -->
+                <div class="w-full lg:w-1/2">
+                  <h3 class="text-xl font-semibold mb-2">E-Commerce SEO in Downtown Dubai</h3>
+                  <p class="mb-2 text-gray-600"><strong>Client:</strong> Leading Fashion Retailer in Dubai</p>
+                  <p class="font-semibold mb-2">Results:</p>
+                  <ul class="list-disc list-inside text-gray-600 mb-4">
+                    <li>150% increase in organic traffic within 6 months</li>
+                    <li>85% boost in online sales through targeted SEO campaigns</li>
+                    <li>#1 ranking for high-competition keywords like “luxury fashion in Dubai”</li>
+                  </ul>
+                  <blockquote class="italic text-gray-700 border-t pt-4">
+                    “Brandstory transformed our online visibility. Our sales skyrocketed thanks to their expert SEO strategies!”
+                  </blockquote>
+                  <p class="mt-2 font-semibold text-gray-800">Mighty Warner</p>
+                </div>
+              </div>
+              </div>
+              <div class="swiper-slide">
+              <div class="bg-white rounded-xl shadow p-2 md:p-8 flex flex-col lg:flex-row gap-8 items-center">
+                <!-- Left Side Image -->
+                <div class="flex-shrink-0 w-full lg:w-1/2">
+                  <img src="./images/images.jpeg" alt="Client" class="rounded-lg w-full object-cover">
+                </div>
+  
+                <!-- Right Side Text Content -->
+                <div class="w-full lg:w-1/2">
+                  <h3 class="text-xl font-semibold mb-2">E-Commerce SEO in Downtown Dubai</h3>
+                  <p class="mb-2 text-gray-600"><strong>Client:</strong> Leading Fashion Retailer in Dubai</p>
+                  <p class="font-semibold mb-2">Results:</p>
+                  <ul class="list-disc list-inside text-gray-600 mb-4">
+                    <li>150% increase in organic traffic within 6 months</li>
+                    <li>85% boost in online sales through targeted SEO campaigns</li>
+                    <li>#1 ranking for high-competition keywords like “luxury fashion in Dubai”</li>
+                  </ul>
+                  <blockquote class="italic text-gray-700 border-t pt-4">
+                    “Brandstory transformed our online visibility. Our sales skyrocketed thanks to their expert SEO strategies!”
+                  </blockquote>
+                  <p class="mt-2 font-semibold text-gray-800">Mighty Warner</p>
+                </div>
+              </div>
+            </div>
+         
+  
+            <!-- Duplicate for more slides -->
+            <!-- Add more swiper-slide blocks as needed -->
+  
+          </div>
+        </div>
+  
+        <!-- Pagination Dots -->
+        <!-- <div class="swiper-pagination mt-6 !relative !bottom-0"></div> -->
+        <div class="swiper-pagination mt-6 !relative !bottom-0 h-4 flex justify-center"></div>
+
+      </div>
+  
+      <!-- Call to Action -->
+      <div class="text-center mt-10">
+        <p class="mb-3">Want to see similar results for your business?</p>
+        <button class="bg-[#7C3AED] hover:bg-[#6D28D9] text-white px-6 py-3 rounded-lg font-semibold transition duration-300">
+          Get a Free SEO Audit
+        </button>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Section 9 -->
+  <section id="media" class="bg-purple-100 py-12">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-xl md:text-4xl font-bold mb-4">Our Experience Extends Across All Social Media Channels, Ensuring Your complete Process.</h2>
+      <!-- <p class="text-gray-600 mb-6">Connect on social platforms</p> -->
+  
+      <div class="flex justify-center -space-x-4">
+        <!-- Facebook -->
+        <div class="w-14 h-14 bg-blue-600 cursor-pointer rounded-full flex items-center justify-center text-white text-xl border-4 border-white shadow-md">
+          <i class="fab fa-facebook-f"></i>
+        </div>
+        <!-- Twitter -->
+        <div class="w-14 h-14 bg-sky-400 cursor-pointer rounded-full flex items-center justify-center text-white text-xl border-4 border-white shadow-md">
+          <i class="fab fa-twitter"></i>
+        </div>
+        <!-- Instagram -->
+        <div class="w-14 h-14 bg-pink-500 cursor-pointer rounded-full flex items-center justify-center text-white text-xl border-4 border-white shadow-md">
+          <i class="fab fa-instagram"></i>
+        </div>
+        <!-- YouTube -->
+        <div class="w-14 h-14 bg-red-600 cursor-pointer rounded-full flex items-center justify-center text-white text-xl border-4 border-white shadow-md">
+          <i class="fab fa-youtube"></i>
+        </div>
+        <!-- LinkedIn -->
+        <div class="w-14 h-14 bg-blue-800 cursor-pointer rounded-full flex items-center justify-center text-white text-xl border-4 border-white shadow-md">
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 10 -->
+
+  <section id="business" id="section10" class="py-16 bg-white text-center">
+    <div class="max-w-3xl mx-auto px-2">
+      <h2 class="text-xl md:text-4xl md:text-4xl font-bold text-gray-800 mb-4">
+        Serving Business Across Dubai
+      </h2>
+      <!-- <p class="text-lg text-gray-600">
+        We aim to deliver world-class solutions through innovation, collaboration, and dedication. Join us on this journey to make a real impact.
+      </p> -->
+      <p class="text-md text-gray-600">
+      As a leading SEO company in Dubai, We understand the unique digital landscape of the city's diverse business hub. Whether you're a luxury retailer
+      in Downtown Dubai, A tech startup in Business Bay, or a restaurant in Dubai Marina, Our Dubai-focused SEO Strategies ensure you stand out in local search results.    
+      </p>
+    </div>
+  </section>
+
+  
+  <!-- Section 11 -->
+
+  <section id="location" class="py-16 bg-gray-100 text-center">
+    <!-- Heading -->
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-xl md:text-4xl font-bold text-gray-800 mb-8">
+        Our Key Service Areas in Dubai 
+      </h2>
+  
+      <!-- Map Image -->
+      <img src="./images/Vf1CE69r-google_maps_dubai.jpg" alt="Map" class="mx-auto rounded-lg shadow-lg mb-10" />
+    </div>
+  
+    <!-- Info Div Below Map -->
+     <div class=" lg:flex mx-6 md:mx-24">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-8 bg-white shadow-md p-6 rounded-lg my-8">
+      <!-- Image on Left -->
+      <img src="https://via.placeholder.com/150" alt="Location Icon" class="w-16 h-16 rounded-full object-cover" />
+  
+      <!-- Text on Right -->
+      <div class="text-left">
+        <h3 class="text-xl font-semibold text-gray-800">Abu Dhabi</h3>
+        <p class="text-gray-600 text-sm mt-2">
+          123 Business Street,<br />
+          Tech City, Innovation State<br />
+          Open: Mon–Fri, 9AM–6PM
+        </p>
+      </div>
+    </div>
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-8 bg-white shadow-md p-6 rounded-lg my-8">
+        <!-- Image on Left -->
+        <img src="https://via.placeholder.com/150" alt="Location Icon" class="w-16 h-16 rounded-full object-cover" />
+    
+        <!-- Text on Right -->
+        <div class="text-left">
+          <h3 class="text-xl font-semibold text-gray-800">Down Town</h3>
+          <p class="text-gray-600 text-sm mt-2">
+            123 Business Street,<br />
+            Tech City, Innovation State<br />
+            Open: Mon–Fri, 9AM–6PM
+          </p>
+        </div>
+      </div>
+      <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-8 bg-white shadow-md p-6 rounded-lg my-8">
+        <!-- Image on Left -->
+        <img src="https://via.placeholder.com/150" alt="Location Icon" class="w-16 h-16 rounded-full object-cover" />
+    
+        <!-- Text on Right -->
+        <div class="text-left">
+          <h3 class="text-xl font-semibold text-gray-800">Office</h3>
+          <p class="text-gray-600 text-sm mt-2">
+            123 Business Street,<br />
+            Tech City, Innovation State<br />
+            Open: Mon–Fri, 9AM–6PM
+          </p>
+        </div>
+    </div>
+      </div>
+  </section>
+  <section id="grow" class="seo-audit-section">
+    <div class="seo-content">
+      <h2 class="text-xl md:text-4xl">Ready to Grow Your Business with SEO in Dubai?</h2>
+      <p>Don’t let your competitors outrank you. Take the first step toward higher rankings,<br> more traffic, and increased revenue with our expert SEO services.</p>
+
+      <h3>Get a Free SEO Audit Today!</h3>
+      <ul>
+        <li>Personalized strategy for your business</li>
+        <li>Competitor analysis & keyword opportunities</li>
+        <li>No-obligation consultation with an SEO expert</li>
+      </ul>
+
+      <div class="contact-boxes">
+        <div class="contact-box">
+          📞 <a href="tel:+971522831655">+971 52 283 1655</a><br/>
+          📧 <a href="mailto:info@brandstory.ae">info@brandstory.ae</a>
+        </div>
+        <div class="contact-box">
+          📍 G5, Al Meheri Plaza, opp DBC Building,<br/>
+          Al Khabaisi Area, Deira Dubai – 81577,<br/>
+          United Arab Emirates
+        </div>
+      </div>
+
+      <button class="cta-button" onclick="requestAudit()">Request a Free SEO Audit</button>
+
+      <p class="limited-offer">Limited-Time Offer: Get a FREE SEO strategy session when you sign up this month!</p>
+    </div>
+  </section>
+
+  <script>
+    function requestAudit() {
+      alert("Redirecting to the SEO Audit request form...");
+      // In real case: window.location.href = '/seo-audit-form';
+    }
+  </script>
+
+  
+  <!-- Section 12 -->
+
+  <section class="py-12 px-4 bg-gray-50" id="faq">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">Frequently Asked Questions</h2>
+      
+      <div class="flex lg:flex-row flex-col items-center justify-center mb-6 gap-4">
+        <span class="tab-button px-4 py-2 cursor-pointer  text-black rounded" data-tab="general">General FAQ</span>
+        <span class="tab-button px-4 py-2 cursor-pointer  text-black rounded" data-tab="specific">Dubai Specific SEO FAQs</span>
+        <span class="tab-button px-4 py-2 cursor-pointer text-black rounded" data-tab="pricing">Pricing & Process FAQs</span>
+        <span class="tab-button px-4 py-2 cursor-pointer text-black rounded" data-tab="company">Company & Expertise FAQs</span>
+      
+    </div>
+  
+      <div id="general" class="tab-content hidden">
+        <div class="faq-item mb-4 p-4 border rounded shadow">
+          <h3 class="font-semibold text-lg">What is your refund policy?</h3>
+          <p class="text-gray-700 mt-2">We offer a full refund within 14 days of purchase if you're not satisfied with the course.</p>
+        </div>
+      
+        <div class="faq-item mb-4 p-4 border rounded shadow">
+          <h3 class="font-semibold text-lg">How do I access the courses?</h3>
+          <p class="text-gray-700 mt-2">Once you enroll, you can access the courses through your dashboard.</p>
+        </div>
+      </div>
+      
+      <div id="specific" class="tab-content hidden">
+        <div class="faq-item mb-4 p-4 border rounded shadow">
+          <h3 class="font-semibold text-lg">What courses do you offer?</h3>
+          <p class="text-gray-700 mt-2">We offer courses in Data Science, Web Development, and Cloud Computing.</p>
+        </div>
+      
+        <div class="faq-item mb-4 p-4 border rounded shadow">
+          <h3 class="font-semibold text-lg">Are the courses self-paced?</h3>
+          <p class="text-gray-700 mt-2">Yes, all our courses are self-paced so you can learn anytime, anywhere.</p>
+        </div>
+      </div>
+      
+      <div id="pricing" class="tab-content hidden">
+        <div class="faq-item mb-4 p-4 border rounded shadow">
+          <h3 class="font-semibold text-lg">Is there a free trial?</h3>
+          <p class="text-gray-700 mt-2">Yes, we offer a 7-day free trial for all new users.</p>
+        </div>
+      
+        <div class="faq-item mb-4 p-4 border rounded shadow">
+          <h3 class="font-semibold text-lg">What payment methods do you accept?</h3>
+          <p class="text-gray-700 mt-2">We accept credit/debit cards, UPI, and PayPal.</p>
+        </div>
+      </div>
+      <div id="company" class="tab-content hidden">
+        <div class="faq-item mb-4 p-4 border rounded shadow">
+          <h3 class="font-semibold text-lg">Is there a free trial?</h3>
+          <p class="text-gray-700 mt-2">Yes, we offer a 7-day free trial for all new users.</p>
+        </div>
+      
+        <div class="faq-item mb-4 p-4 border rounded shadow">
+          <h3 class="font-semibold text-lg">What payment methods do you accept?</h3>
+          <p class="text-gray-700 mt-2">We accept credit/debit cards, UPI, and PayPal.</p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+  
+  
+ 
+ 
+ 
+  <script>
+    function showTab(tabId) {
+      // Hide all tab contents
+      document.querySelectorAll('.tab-imp').forEach(tab => tab.classList.add('hidden'));
+  
+      // Remove active styles from all buttons
+      document.querySelectorAll('.tab-but').forEach(btn => {
+        btn.classList.remove('bg-purple-200', 'font-bold');
+      });
+  
+      // Show selected tab and highlight its button
+      document.getElementById(tabId).classList.remove('hidden');
+      document.getElementById('btn-' + tabId).classList.add('bg-purple-200', 'font-bold');
+    }
+  
+    // Initialize first tab as active
+    document.addEventListener('DOMContentLoaded', () => {
+      showTab('tab1');
+    });
+  </script>
+  
+
+   <!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- <script>
+  const swiper = new Swiper('.mySwiper', {
+    // loop: true,
+    spaceBetween: 30,
+    // centeredSlides: true,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+  });
+</script> -->
+
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+  });
+</script>
+
+</body>
+</html>
